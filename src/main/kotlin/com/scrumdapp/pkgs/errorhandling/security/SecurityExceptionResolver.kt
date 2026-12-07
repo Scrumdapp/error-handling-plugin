@@ -1,9 +1,9 @@
-package com.scrumdapp.errorhandling.security
+package com.scrumdapp.pkgs.errorhandling.security
 
-import com.scrumdapp.errorhandling.logging.ApplicationExceptionLogger
-import com.scrumdapp.errorhandling.mvc.exceptions.ApplicationException
-import com.scrumdapp.errorhandling.security.exceptions.ForbiddenException
-import com.scrumdapp.errorhandling.security.exceptions.NotAuthorizedException
+import com.scrumdapp.pkgs.errorhandling.logging.ApplicationExceptionLogger
+import com.scrumdapp.pkgs.errorhandling.mvc.exceptions.ApplicationException
+import com.scrumdapp.pkgs.errorhandling.security.exceptions.ForbiddenException
+import com.scrumdapp.pkgs.errorhandling.security.exceptions.NotAuthorizedException
 import jakarta.servlet.http.HttpServletRequest
 import jakarta.servlet.http.HttpServletResponse
 import org.springframework.http.MediaType

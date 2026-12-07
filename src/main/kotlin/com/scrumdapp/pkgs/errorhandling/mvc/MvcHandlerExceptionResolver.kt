@@ -1,7 +1,7 @@
-package com.scrumdapp.errorhandling.mvc
+package com.scrumdapp.pkgs.errorhandling.mvc
 
-import com.scrumdapp.errorhandling.logging.ApplicationExceptionLogger
-import com.scrumdapp.errorhandling.mvc.exceptions.validation.ValidationException
+import com.scrumdapp.pkgs.errorhandling.logging.ApplicationExceptionLogger
+import com.scrumdapp.pkgs.errorhandling.mvc.exceptions.validation.ValidationException
 import jakarta.servlet.http.HttpServletRequest
 import jakarta.servlet.http.HttpServletResponse
 import org.springframework.core.Ordered

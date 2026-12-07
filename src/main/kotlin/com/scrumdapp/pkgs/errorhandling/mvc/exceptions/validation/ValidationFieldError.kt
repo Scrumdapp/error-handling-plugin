@@ -1,4 +1,4 @@
-package com.scrumdapp.errorhandling.mvc.exceptions.validation
+package com.scrumdapp.pkgs.errorhandling.mvc.exceptions.validation
 
 data class ValidationFieldError(
     val field: String,

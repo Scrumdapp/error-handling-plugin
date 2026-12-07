@@ -1,4 +1,4 @@
-package com.scrumdapp.errorhandling
+package com.scrumdapp.pkgs.errorhandling
 
 import org.springframework.boot.autoconfigure.SpringBootApplication
 import org.springframework.boot.runApplication

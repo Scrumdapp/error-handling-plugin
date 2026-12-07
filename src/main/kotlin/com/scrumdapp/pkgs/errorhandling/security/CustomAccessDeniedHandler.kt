@@ -1,4 +1,4 @@
-package com.scrumdapp.errorhandling.security
+package com.scrumdapp.pkgs.errorhandling.security
 
 import jakarta.servlet.http.HttpServletRequest
 import jakarta.servlet.http.HttpServletResponse

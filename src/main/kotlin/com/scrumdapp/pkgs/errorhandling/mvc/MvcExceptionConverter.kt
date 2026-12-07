@@ -1,15 +1,15 @@
-package com.scrumdapp.errorhandling.mvc
+package com.scrumdapp.pkgs.errorhandling.mvc
 
-import com.scrumdapp.errorhandling.mvc.exceptions.ApplicationException
-import com.scrumdapp.errorhandling.mvc.exceptions.BadRequestException
-import com.scrumdapp.errorhandling.mvc.exceptions.ResourceNotFoundException
-import com.scrumdapp.errorhandling.mvc.exceptions.InternalServerErrorException
-import com.scrumdapp.errorhandling.mvc.exceptions.MediaTypeNotSupportedException
-import com.scrumdapp.errorhandling.mvc.exceptions.MethodNotAllowedException
-import com.scrumdapp.errorhandling.mvc.exceptions.NotAcceptableException
-import com.scrumdapp.errorhandling.security.exceptions.ForbiddenException
-import com.scrumdapp.errorhandling.mvc.exceptions.validation.ValidationException
-import com.scrumdapp.errorhandling.mvc.exceptions.validation.ValidationFieldError
+import com.scrumdapp.pkgs.errorhandling.mvc.exceptions.ApplicationException
+import com.scrumdapp.pkgs.errorhandling.mvc.exceptions.BadRequestException
+import com.scrumdapp.pkgs.errorhandling.mvc.exceptions.ResourceNotFoundException
+import com.scrumdapp.pkgs.errorhandling.mvc.exceptions.InternalServerErrorException
+import com.scrumdapp.pkgs.errorhandling.mvc.exceptions.MediaTypeNotSupportedException
+import com.scrumdapp.pkgs.errorhandling.mvc.exceptions.MethodNotAllowedException
+import com.scrumdapp.pkgs.errorhandling.mvc.exceptions.NotAcceptableException
+import com.scrumdapp.pkgs.errorhandling.security.exceptions.ForbiddenException
+import com.scrumdapp.pkgs.errorhandling.mvc.exceptions.validation.ValidationException
+import com.scrumdapp.pkgs.errorhandling.mvc.exceptions.validation.ValidationFieldError
 import org.springframework.beans.TypeMismatchException
 import org.springframework.http.converter.HttpMessageNotReadableException
 import org.springframework.stereotype.Component

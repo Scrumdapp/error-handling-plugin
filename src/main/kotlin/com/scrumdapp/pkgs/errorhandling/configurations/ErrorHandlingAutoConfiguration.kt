@@ -1,11 +1,11 @@
-package com.scrumdapp.errorhandling.configurations
+package com.scrumdapp.pkgs.errorhandling.configurations
 
-import com.scrumdapp.errorhandling.logging.ApplicationExceptionLogger
-import com.scrumdapp.errorhandling.mvc.MvcHandlerExceptionResolver
-import com.scrumdapp.errorhandling.mvc.MvcExceptionConverter
-import com.scrumdapp.errorhandling.security.CustomAccessDeniedHandler
-import com.scrumdapp.errorhandling.security.CustomAuthenticationEntrypoint
-import com.scrumdapp.errorhandling.security.SecurityExceptionResolver
+import com.scrumdapp.pkgs.errorhandling.logging.ApplicationExceptionLogger
+import com.scrumdapp.pkgs.errorhandling.mvc.MvcHandlerExceptionResolver
+import com.scrumdapp.pkgs.errorhandling.mvc.MvcExceptionConverter
+import com.scrumdapp.pkgs.errorhandling.security.CustomAccessDeniedHandler
+import com.scrumdapp.pkgs.errorhandling.security.CustomAuthenticationEntrypoint
+import com.scrumdapp.pkgs.errorhandling.security.SecurityExceptionResolver
 import org.springframework.boot.autoconfigure.AutoConfiguration
 import org.springframework.boot.autoconfigure.condition.ConditionalOnMissingBean
 import org.springframework.context.annotation.Bean

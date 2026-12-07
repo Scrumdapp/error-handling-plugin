@@ -1,4 +1,4 @@
-package com.scrumdapp.errorhandling.mvc.exceptions
+package com.scrumdapp.pkgs.errorhandling.mvc.exceptions
 
 data class ApplicationErrorResponse(
     val status: Int,

@@ -1,4 +1,4 @@
-package com.scrumdapp.errorhandling.security
+package com.scrumdapp.pkgs.errorhandling.security
 
 import org.springframework.security.config.annotation.web.builders.HttpSecurity
 
